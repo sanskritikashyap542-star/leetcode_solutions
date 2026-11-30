@@ -36,6 +36,7 @@ my leetcode_solution
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0283-move-zeroes) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0674-longest-continuous-increasing-subsequence) |
 ## Two Pointers
 |  |
 | ------- |
