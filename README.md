@@ -33,6 +33,7 @@ my leetcode_solution
 | [0035-search-insert-position](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0283-move-zeroes) |
 ## Two Pointers
@@ -105,6 +106,7 @@ my leetcode_solution
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Memoization
 |  |
 | ------- |
