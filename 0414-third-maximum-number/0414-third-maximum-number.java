@@ -12,6 +12,9 @@ class Solution {
             second=first;
             first=nums[i];
             }
+
+
+            
             else if(nums[i]>second){
                 third=second;
                 second=nums[i];
