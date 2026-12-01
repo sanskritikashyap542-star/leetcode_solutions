@@ -38,6 +38,7 @@ my leetcode_solution
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0414-third-maximum-number) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0674-longest-continuous-increasing-subsequence) |
 ## Two Pointers
 |  |
@@ -74,6 +75,7 @@ my leetcode_solution
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0088-merge-sorted-array) |
+| [0414-third-maximum-number](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0414-third-maximum-number) |
 ## Binary Search
 |  |
 | ------- |
