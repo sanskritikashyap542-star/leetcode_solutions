@@ -37,6 +37,7 @@ my leetcode_solution
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0414-third-maximum-number) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0674-longest-continuous-increasing-subsequence) |
@@ -58,6 +59,7 @@ my leetcode_solution
 | ------- |
 | [0001-two-sum](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0217-contains-duplicate) |
 ## String
 |  |
 | ------- |
@@ -75,6 +77,7 @@ my leetcode_solution
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0414-third-maximum-number) |
 ## Binary Search
 |  |
