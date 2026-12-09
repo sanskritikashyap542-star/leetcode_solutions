@@ -113,6 +113,7 @@ my leetcode_solution
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0094-binary-tree-inorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -132,4 +133,16 @@ my leetcode_solution
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
