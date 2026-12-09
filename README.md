@@ -72,6 +72,7 @@ my leetcode_solution
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0125-valid-palindrome) |
+| [0459-repeated-substring-pattern](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0459-repeated-substring-pattern) |
 ## Trie
 |  |
 | ------- |
@@ -97,14 +98,17 @@ my leetcode_solution
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0459-repeated-substring-pattern) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0459-repeated-substring-pattern) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/sanskritikashyap542-star/leetcode_solutions/tree/master/0459-repeated-substring-pattern) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
